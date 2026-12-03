@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f2eb">
+    <meta name="description" content="An interactive look at web technology, database, and AI trends in Stack Overflow's Developer Surveys from 2020 to 2026.">
+    <title>Developer Pulse — Stack Overflow Survey Trends</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Developer Pulse home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>Developer<span class="brand-light">Pulse</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#web">Web stack</a>
+        <a href="#databases">Databases</a>
+        <a href="#ai">AI &amp; developers</a>
+        <a href="#sources">Sources</a>
+      </nav>
+      <a class="header-issue" href="#methodology"><span class="live-dot"></span> 2020 — 2026 / 7 years</a>
+    </header>
+
+    <main id="top">
+      <section class="hero page-wrap">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> THE DEVELOPER SURVEY, READ AS A TIMELINE</div>
+          <h1>The stack stayed web-first.<br><em>Databases shifted.</em><br>AI went mainstream.</h1>
+          <p class="hero-deck">Seven years of Stack Overflow Developer Surveys reveal a familiar web foundation, a new database front-runner, and a fast-changing relationship with AI.</p>
+          <a class="jump-link" href="#web">Explore the data <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-art" aria-label="Three themes: web technologies, databases, and artificial intelligence">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="orbit orbit-three"></div>
+          <div class="art-center"><span>DEV</span><strong>’26</strong></div>
+          <span class="art-tag tag-web">01 / WEB</span>
+          <span class="art-tag tag-db">02 / DATA</span>
+          <span class="art-tag tag-ai">03 / AI</span>
+          <span class="art-number">7</span>
+          <span class="art-caption">surveys<br>one changing craft</span>
+        </div>
+        <div class="hero-foot">
+          <span>SCROLL TO FOLLOW THE SHIFT</span>
+          <span class="hero-foot-line"></span>
+          <span>2020 <b>→</b> 2026</span>
+        </div>
+      </section>
+
+      <section class="overview page-wrap" aria-label="Highlights">
+        <div class="overview-heading">
+          <span class="section-kicker">AT A GLANCE</span>
+          <span class="overview-note">The latest reported usage, all respondents</span>
+        </div>
+        <div class="stat-grid">
+          <article class="stat-card stat-web">
+            <div class="stat-top"><span class="stat-index">01</span><span class="stat-label">WEB FRAMEWORK</span></div>
+            <div class="stat-value">46<span>%</span></div>
+            <div class="stat-name">Node.js <span class="stat-arrow">↗</span></div>
+            <div class="stat-bottom">Most-used web technology in 2026</div>
+          </article>
+          <article class="stat-card stat-db">
+            <div class="stat-top"><span class="stat-index">02</span><span class="stat-label">DATABASE</span></div>
+            <div class="stat-value">58<span>%</span></div>
+            <div class="stat-name">PostgreSQL <span class="stat-arrow">↗</span></div>
+            <div class="stat-bottom">Up from 36% in 2020</div>
+          </article>
+          <article class="stat-card stat-ai">
+            <div class="stat-top"><span class="stat-index">03</span><span class="stat-label">AI AT WORK</span></div>
+            <div class="stat-value">83<span>%</span></div>
+            <div class="stat-name">Use an AI tool <span class="stat-arrow">↗</span></div>
+            <div class="stat-bottom">At least one AI tool or agent in 2026</div>
+          </article>
+        </div>
+      </section>
+
+      <section class="story-section page-wrap" id="web">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker"><span class="kicker-number">A</span> WEB TECHNOLOGIES</span>
+            <h2>The web keeps its<br><em>JavaScript backbone.</em></h2>
+          </div>
+          <p class="section-intro">The top tools are recognizable year after year. What changes is the balance: React overtook jQuery, TypeScript gained ground, and Node.js remains a constant despite an unusual dip in 2021.</p>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-heading">
+            <div>
+              <span class="chart-overline">WEB FRAMEWORKS &amp; TECHNOLOGIES</span>
+              <h3>Framework popularity, 2020—2026</h3>
+            </div>
+            <span class="chart-unit">SHARE OF RESPONDENTS</span>
+          </div>
+          <div class="chart-legend" id="web-legend" aria-label="Toggle chart series"></div>
+          <div class="chart-scroll">
+            <svg id="web-chart" class="data-chart" role="img" aria-label="Line chart of Node.js, React, jQuery, and Next.js usage from 2020 through 2026"></svg>
+          </div>
+          <div class="chart-foot"><span>Click a legend item to show or hide a technology.</span><span>2026 respondents · n = 10,281</span></div>
+        </div>
+
+        <div class="insight-grid">
+          <article class="insight-card">
+            <span class="insight-mark">↗</span>
+            <span class="insight-label">THE HANDOFF</span>
+            <h3>React passed jQuery.</h3>
+            <p>In 2020, jQuery was ahead of React <strong>43% to 36%</strong>. React moved ahead in 2021 and reached <strong>43% in 2022</strong>; by 2026, it stood at <strong>42%</strong>, compared with jQuery at <strong>20%</strong>.</p>
+          </article>
+          <article class="insight-card">
+            <span class="insight-mark">↗</span>
+            <span class="insight-label">THE LANGUAGE LAYER</span>
+            <h3>TypeScript is up; JavaScript endures.</h3>
+            <p>JavaScript remained the most-used language in 2026 at <strong>62%</strong>. TypeScript grew from <strong>25% (2020)</strong> to <strong>44% (2026)</strong>, while HTML/CSS remained widely used at <strong>58%</strong>.</p>
+          </article>
+          <article class="insight-card">
+            <span class="insight-mark">↗</span>
+            <span class="insight-label">THE SERVER SIDE</span>
+            <h3>Node.js holds the lead.</h3>
+            <p>Node.js was the leading web technology in both 2020 (<strong>51%</strong>) and 2026 (<strong>46%</strong>). Its 2021 reading fell to <strong>34%</strong> before recovering, so that one-year dip is best read cautiously—not as a clean measure of migration.</p>
+          </article>
+        </div>
+        <p class="answer-note"><strong>Similarity:</strong> JavaScript-centric tooling and full-stack development stayed central. <strong>Difference:</strong> older jQuery usage receded as React, Next.js, and TypeScript became more prominent. <strong>Trend:</strong> a mature core with frameworks and tooling continuing to rotate around it.</p>
+      </section>
+
+      <section class="story-section databases-section" id="databases">
+        <div class="page-wrap">
+          <div class="section-heading">
+            <div>
+              <span class="section-kicker"><span class="kicker-number">B</span> DATABASES</span>
+              <h2>A new leader.<br><em>A broader toolkit.</em></h2>
+            </div>
+            <p class="section-intro">The clearest long-term reversal is in databases. PostgreSQL gained steadily while MySQL declined. SQLite and Redis also climbed, suggesting developers work across complementary storage and caching tools.</p>
+          </div>
+
+          <div class="chart-card chart-card-dark">
+            <div class="chart-heading">
+              <div>
+                <span class="chart-overline">DATABASE ENVIRONMENTS</span>
+                <h3>Usage over seven surveys</h3>
+              </div>
+              <span class="chart-unit">SHARE OF RESPONDENTS</span>
+            </div>
+            <div class="chart-legend" id="database-legend" aria-label="Toggle chart series"></div>
+            <div class="chart-scroll">
+              <svg id="database-chart" class="data-chart" role="img" aria-label="Line chart of PostgreSQL, MySQL, SQLite, Redis, and MongoDB usage from 2020 through 2026"></svg>
+            </div>
+            <div class="chart-foot"><span>Click a legend item to show or hide a database.</span><span>2026 respondents · n = 12,061</span></div>
+          </div>
+
+          <div class="database-callout">
+            <div class="callout-number">+22<span> pts</span></div>
+            <div class="callout-copy"><span class="insight-label">POSTGRESQL’S GAIN, 2020—2026</span><h3>It moved from second place to first.</h3><p>PostgreSQL rose from <strong>36.1%</strong> to <strong>57.9%</strong>. MySQL fell from <strong>55.6%</strong> to <strong>35.1%</strong>; PostgreSQL first moved ahead in the 2023 survey.</p></div>
+            <div class="callout-divider"></div>
+            <div class="callout-side"><span class="side-value">42.1%</span><span>SQLite in 2026<br><small>up from 31.2% in 2020</small></span></div>
+            <div class="callout-side"><span class="side-value">28.3%</span><span>Redis in 2026<br><small>up from 18.3% in 2020</small></span></div>
+          </div>
+          <p class="answer-note"><strong>Similarity:</strong> relational databases remain the foundation. <strong>Difference:</strong> PostgreSQL’s lead widened, while MySQL’s share declined; SQLite and Redis gained. <strong>Trend:</strong> survey answers support a more mixed database toolkit, not a single database replacing all others.</p>
+        </div>
+      </section>
+
+      <section class="story-section page-wrap" id="ai">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker"><span class="kicker-number">C</span> AI &amp; DEVELOPERS</span>
+            <h2>Adoption surged.<br><em>Trust stayed conditional.</em></h2>
+          </div>
+          <p class="section-intro">AI moved from a new survey topic in 2023 to a routine work tool. But the story is not uncritical enthusiasm: favorable views dipped as adoption expanded, and developers still emphasize verification.</p>
+        </div>
+
+        <div class="ai-grid">
+          <div class="chart-card ai-adoption-card">
+            <div class="chart-heading">
+              <div>
+                <span class="chart-overline">AI TOOLS IN THE DEVELOPMENT PROCESS</span>
+                <h3>Usage and outlook rose fast</h3>
+              </div>
+              <span class="chart-unit">ALL RESPONDENTS</span>
+            </div>
+            <div class="ai-milestones" aria-label="AI adoption milestones">
+              <div class="ai-milestone"><span class="milestone-year">2023</span><div class="milestone-bar"><i style="--bar:70%"></i></div><strong>70%</strong><span>using or planning to use</span></div>
+              <div class="ai-milestone"><span class="milestone-year">2024</span><div class="milestone-bar"><i style="--bar:76%"></i></div><strong>76%</strong><span>using or planning to use</span></div>
+              <div class="ai-milestone"><span class="milestone-year">2025</span><div class="milestone-bar"><i style="--bar:84%"></i></div><strong>84%</strong><span>using or planning to use</span></div>
+              <div class="ai-milestone milestone-current"><span class="milestone-year">2026</span><div class="milestone-bar"><i style="--bar:83%"></i></div><strong>83%</strong><span>currently use at least one AI tool</span></div>
+            </div>
+            <p class="chart-note">Caution: the 2026 question changed to current AI use in a work role, so its 83% is not directly equivalent to the earlier “use or plan to use” measure.</p>
+          </div>
+          <div class="sentiment-card">
+            <span class="chart-overline">SENTIMENT DIDN’T CLIMB WITH ADOPTION</span>
+            <h3>Favorability cooled,<br>then leveled out.</h3>
+            <div class="sentiment-bars" aria-label="Favorable sentiment toward AI tools: 77 percent in 2023, 72 percent in 2024, 60 percent in 2025, and 62 percent in 2026">
+              <div><span>2023</span><i style="--bar:77%"></i><b>77%</b></div>
+              <div><span>2024</span><i style="--bar:72%"></i><b>72%</b></div>
+              <div><span>2025</span><i style="--bar:60%"></i><b>60%</b></div>
+              <div><span>2026</span><i style="--bar:62%"></i><b>62%</b></div>
+            </div>
+            <p>Favorable or very favorable responses. By 2026, 62% were favorable; 21.5% were unfavorable.</p>
+          </div>
+        </div>
+
+        <div class="ai-impact">
+          <div class="impact-heading">
+            <span class="section-kicker">WHAT AI IS DOING AT WORK · 2026</span>
+            <p>Respondents most often reported practical help with implementation and debugging. Tasks requiring broad accountability or communication received a more mixed response.</p>
+          </div>
+          <div class="impact-list">
+            <div class="impact-row"><span>Code implementation</span><div class="impact-track"><i style="--bar:75%"></i></div><strong>75%</strong><small>find it useful</small></div>
+            <div class="impact-row"><span>Debugging / refactoring</span><div class="impact-track"><i style="--bar:73%"></i></div><strong>73%</strong><small>find it useful</small></div>
+            <div class="impact-row"><span>Documentation</span><div class="impact-track"><i style="--bar:66%"></i></div><strong>66%</strong><small>find it useful</small></div>
+            <div class="impact-row"><span>Code review</span><div class="impact-track"><i style="--bar:65%"></i></div><strong>65%</strong><small>find it useful</small></div>
+            <div class="impact-row impact-row-muted"><span>Communication</span><div class="impact-track"><i style="--bar:35%"></i></div><strong>35%</strong><small>find it useful</small></div>
+          </div>
+          <div class="verification-strip">
+            <div><strong>76.5%</strong><span>run AI output locally</span></div>
+            <div><strong>63.9%</strong><span>compare it with codebase context</span></div>
+            <div><strong>9.6%</strong><span>use AI output as-is</span></div>
+            <p>Verification is part of the workflow: trust is strongest when developers can check the result.</p>
+          </div>
+        </div>
+        <p class="answer-note"><strong>Similarity:</strong> developers value AI for accelerating coding work. <strong>Difference:</strong> adoption rose while positive sentiment fell from 77% in 2023 to 60% in 2025, then edged to 62% in 2026. <strong>Trend:</strong> AI is increasingly integrated, especially for code and debugging, while careful review and human judgment remain essential.</p>
+      </section>
+
+      <section class="methodology page-wrap" id="methodology">
+        <div class="method-icon" aria-hidden="true">i</div>
+        <div>
+          <span class="section-kicker">HOW TO READ THIS</span>
+          <h2>Trends, not a perfect experiment.</h2>
+          <p>Each year's survey is a new, voluntary sample; response counts and question wording vary. Technology questions are generally multi-select, so percentages do not add to 100%. The 2021 Node.js dip and 2025 database / framework movements may reflect survey design, sample, and option changes as well as real-world use. AI-specific usage questions begin in 2023; pre-2023 AI values are not available in a directly comparable series. Figures are reported percentages, rounded as shown, not population estimates.</p>
+          <p>The website presents a descriptive comparison, not evidence that one technology caused a change in another.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer page-wrap" id="sources">
+      <div class="footer-top">
+        <div>
+          <a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Developer<span class="brand-light">Pulse</span></span></a>
+          <p>A visual reading of Stack Overflow Developer Survey results, 2020–2026.</p>
+        </div>
+        <div class="source-links">
+          <span class="section-kicker">PRIMARY SOURCES</span>
+          <div class="source-years">
+            <a href="https://survey.stackoverflow.co/2020" target="_blank" rel="noreferrer">2020 ↗</a>
+            <a href="https://survey.stackoverflow.co/2021" target="_blank" rel="noreferrer">2021 ↗</a>
+            <a href="https://survey.stackoverflow.co/2022/" target="_blank" rel="noreferrer">2022 ↗</a>
+            <a href="https://survey.stackoverflow.co/2023/" target="_blank" rel="noreferrer">2023 ↗</a>
+            <a href="https://survey.stackoverflow.co/2024/" target="_blank" rel="noreferrer">2024 ↗</a>
+            <a href="https://survey.stackoverflow.co/2025/technology#most-popular-technologies" target="_blank" rel="noreferrer">2025 ↗</a>
+            <a href="https://survey.stackoverflow.co/2026/technology/data" target="_blank" rel="noreferrer">2026 technology ↗</a>
+            <a href="https://survey.stackoverflow.co/2026/ai/data" target="_blank" rel="noreferrer">2026 AI ↗</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Survey results are © Stack Overflow and contributors. Data is published under the Open Database License (ODbL).</span>
+        <a href="#top">BACK TO TOP ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
